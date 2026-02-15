@@ -7,7 +7,7 @@ I'm a Bachelor of Engineering student specializing in Information Technology, pa
 ---
 
 ## 🌐 Portfolio Website
-👉 **[Visit My Portfolio](https://shusil11.github.io)** 👈
+👉 **[Visit My Portfolio](https://shushil11.github.io)** 👈
 
 ---
 
@@ -37,13 +37,7 @@ I'm a Bachelor of Engineering student specializing in Information Technology, pa
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
 
----
 
-## 📊 GitHub Stats
-
-![Shushil's GitHub stats](https://github-readme-stats.vercel.app/api?username=shusil11&show_icons=true&theme=tokyonight)
-
----
 
 ## 🔥 Featured Projects
 
