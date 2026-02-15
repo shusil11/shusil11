@@ -7,7 +7,7 @@ I'm a Bachelor of Engineering student specializing in Information Technology, pa
 ---
 
 ## 🌐 Portfolio Website
-👉 **[Visit My Portfolio](https://shushil.github.io)** 👈
+👉 **[Visit My Portfolio](https://shusil11.github.io/shushil.github.io/)** 👈
 
 ---
 
